@@ -1,6 +1,3 @@
-
-# Configuration
-
 ## `--config`
 Configuration can be provided in the form of a `toml` file and the `--config` flag.
 

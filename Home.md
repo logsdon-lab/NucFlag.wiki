@@ -1,5 +1,3 @@
-Welcome to the NucFlag wiki!
-
 NucFlag is a tool based on [`NucFreq`](https://github.com/mrvollger/NucFreq) that detects regions that may be misassembled.
 
 The following calls are produced:

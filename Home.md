@@ -12,7 +12,7 @@ NucFlag is a tool based on [`NucFreq`](https://github.com/mrvollger/NucFreq) tha
     * Gap in alignment. Either due to N's or no reads supported region. 
 * `HET`
     * Possible heterozygous (het) site.
-    * Determined by the het ratio of secondary bases read coverage divided by all read coverage.
+    * Determined by the het ratio, the coverage of the second most common base divided by the first most common base coverage plus the second most common base coverage.
 * `ERROR`
     * Region with high het ratio.
 

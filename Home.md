@@ -9,7 +9,7 @@ NucFlag is a tool based on [`NucFreq`](https://github.com/mrvollger/NucFreq) tha
 * `COLLAPSE_VAR`
     * Collapse with variants. Overlaps region with secondary base coverage.
 * `GAP`
-    * Gap in alignment. Either due to N's or no reads supported region. 
+    * Coverage gap with no reads supporting region or scaffolds. 
 * `HET`
     * Possible heterozygous (het) site.
     * Determined by the het ratio, the coverage of the second most common base divided by the first most common base coverage plus the second most common base coverage.

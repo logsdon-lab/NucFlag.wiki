@@ -1,4 +1,7 @@
-NucFlag is a tool based on [`NucFreq`](https://github.com/mrvollger/NucFreq) that detects regions that may be misassembled.
+NucFlag is a tool based on [`NucFreq`](https://github.com/mrvollger/NucFreq) that detects regions that may be disassembled.
+
+> [!WARNING]
+> Wiki is currently in process of updating to `v1.0.0-alpha.1`. See https://github.com/logsdon-lab/NucFlag/pull/54 for more information.
 
 ### Types
 * `MISJOIN`

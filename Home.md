@@ -13,7 +13,7 @@ NucFlag is a tool based on [`NucFreq`](https://github.com/mrvollger/NucFreq) tha
 |`collapse`|Peak in coverage with intersecting insertion/deletion/mismatch bases with low MAPQ and exceeds set ratio.|false|
 |`het_or_mismap`|Peak in mismatches and exceeds set ratio. Either a heterozygous site or mismapping. Default: 0.2 < AF <= 0.5|false|
 |`low_quality`|Peak in mismatches and exceeds set ratio. Default: AF > 0.5|false|
-|`false_duplication`|MAPQ is zero across **all** reads and is half the expected coverage.|false|
+|`false_dup`|Falsely duplicated region. MAPQ is zero across **all** reads and is half the expected coverage.|false|
 |`deletion`|Peak in deletions and exceeds set ratio. When the number of insertions is greater, the deletion call is prioritized.|false|
 |`insertion`|Peak in insertions and exceeds the set ratio. When the number of deletions is greater, the insertion call is prioritized.|false|
 |`mismatch`|All reads do not support the reference.|false|

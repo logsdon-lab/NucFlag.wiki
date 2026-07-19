@@ -1,8 +1,5 @@
 NucFlag is a tool based on [`NucFreq`](https://github.com/mrvollger/NucFreq) that detects regions that may be disassembled.
 
-> [!WARNING]
-> Wiki is currently in process of updating to `v1.0.0-alpha.x`. See https://github.com/logsdon-lab/NucFlag/pull/54 for more information.
-
 ## NucFlag >=v1.0
 
 ### Types
@@ -23,6 +20,9 @@ NucFlag is a tool based on [`NucFreq`](https://github.com/mrvollger/NucFreq) tha
 |`simple_repeat`|Is within a simple repeat (3-6 bp) stretch and exceeds the set ratio of the initial checked call.|true|
 |`other_repeat`|Is within a repeat stretch (7+ bp) and exceeds the set ratio of the initial checked call.|true|
 |`scaffold`|Is scaffold (N's).|true|
+
+Also see here for more info.
+* https://docs.rs/rs-nucflag/0.1.1/rs_nucflag/enum.MisassemblyType.html
 
 ## NucFlag <v1.0
 ### Types
